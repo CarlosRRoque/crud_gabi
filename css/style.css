@@ -1,0 +1,152 @@
+body {
+    background: #f6f9fc;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #004aad;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+}
+
+nav {
+    background: #003a84;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+/* Estilo padrão para inputs e buttons (será sobrescrito para o formulário em linha) */
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    box-sizing: border-box; /* Adicionado para garantir que padding e border não quebrem o layout */
+}
+
+button {
+    background: #004aad;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #003a84;
+}
+
+/* ==== NOVO ESTILO PARA O FORMULÁRIO DE ADIÇÃO (Horizontal) ==== */
+.form-inline {
+    display: flex; /* Ativa o alinhamento horizontal */
+    gap: 15px; /* Espaço entre os campos */
+    flex-wrap: wrap; /* Permite que o formulário quebre em telas pequenas */
+    align-items: center; /* Alinha verticalmente os campos */
+    margin-bottom: 20px; /* Adiciona espaço abaixo do formulário */
+}
+
+/* Sobrescreve a regra "width: 100%" para os inputs dentro do form-inline */
+.form-inline input {
+    flex: 1; /* Permite que o campo cresça e ocupe o espaço disponível */
+    margin: 0; /* Remove a margem vertical padrão */
+    /* Você pode definir uma largura máxima se quiser controlar o tamanho: */
+    /* max-width: 200px; */ 
+}
+
+/* Ajuste específico para o botão no formulário em linha */
+.form-inline button {
+    flex: 0 0 auto; /* O botão usa apenas a largura que precisa */
+    margin: 0;
+    padding: 10px 15px; /* Ajusta o padding do botão */
+}
+
+/* ==== FIM DO NOVO ESTILO ==== */
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th {
+    background: #004aad;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.btn {
+    background: #004aad;
+    padding: 6px 10px;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn-danger {
+    background: #d11a2a;
+    padding: 6px 10px;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.avatar {
+    width: 120px;
+    border-radius: 50%;
+    margin: 15px auto;
+    display: block;
+}
+
+/* ---- Estilo para o usuário logado ---- */
+.usuario-logado {
+    background: #222;
+    color: #fff;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logout-btn {
+    color: #ff5555;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logout-btn:hover {
+    text-decoration: underline;
+}
